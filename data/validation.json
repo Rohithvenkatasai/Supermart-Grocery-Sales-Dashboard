@@ -1,0 +1,701 @@
+{
+  "records": 9994,
+  "unique_order_ids": 9994,
+  "rejected_rows": 0,
+  "duplicate_ids": 0,
+  "sales": 14956982.0,
+  "profit": 3747121.2,
+  "margin": 0.25052655676125035,
+  "average_discount": 0.2268170902541525,
+  "discount_profit_pearson": 1.747623331714095e-05,
+  "date_min": "2015-01-03",
+  "date_max": "2018-12-30",
+  "groups": {
+    "year": {
+      "2018": {
+        "sales": 4977512.0,
+        "profit": 1244182.88,
+        "orders": 3312,
+        "margin": 0.249961
+      },
+      "2017": {
+        "sales": 3871912.0,
+        "profit": 953216.22,
+        "orders": 2587,
+        "margin": 0.246187
+      },
+      "2016": {
+        "sales": 3131959.0,
+        "profit": 797192.99,
+        "orders": 2102,
+        "margin": 0.254535
+      },
+      "2015": {
+        "sales": 2975599.0,
+        "profit": 752529.11,
+        "orders": 1993,
+        "margin": 0.2529
+      }
+    },
+    "month": {
+      "2018-09": {
+        "sales": 705680.0,
+        "profit": 176698.83,
+        "orders": 459,
+        "margin": 0.250395
+      },
+      "2018-12": {
+        "sales": 687245.0,
+        "profit": 173354.37,
+        "orders": 462,
+        "margin": 0.252245
+      },
+      "2018-11": {
+        "sales": 683410.0,
+        "profit": 175386.85,
+        "orders": 459,
+        "margin": 0.256635
+      },
+      "2017-11": {
+        "sales": 551815.0,
+        "profit": 134823.71,
+        "orders": 370,
+        "margin": 0.244328
+      },
+      "2017-09": {
+        "sales": 546728.0,
+        "profit": 137044.3,
+        "orders": 363,
+        "margin": 0.250663
+      },
+      "2017-12": {
+        "sales": 518307.0,
+        "profit": 135821.97,
+        "orders": 352,
+        "margin": 0.262049
+      },
+      "2015-11": {
+        "sales": 480979.0,
+        "profit": 124528.77,
+        "orders": 318,
+        "margin": 0.258907
+      },
+      "2016-11": {
+        "sales": 477720.0,
+        "profit": 121308.72,
+        "orders": 324,
+        "margin": 0.253933
+      },
+      "2016-12": {
+        "sales": 472245.0,
+        "profit": 117760.26,
+        "orders": 316,
+        "margin": 0.249363
+      },
+      "2018-10": {
+        "sales": 443898.0,
+        "profit": 115026.58,
+        "orders": 298,
+        "margin": 0.259128
+      },
+      "2016-09": {
+        "sales": 429658.0,
+        "profit": 108852.15,
+        "orders": 293,
+        "margin": 0.253346
+      },
+      "2015-12": {
+        "sales": 410279.0,
+        "profit": 103099.84,
+        "orders": 278,
+        "margin": 0.251292
+      },
+      "2015-09": {
+        "sales": 382200.0,
+        "profit": 95193.28,
+        "orders": 268,
+        "margin": 0.249067
+      },
+      "2018-05": {
+        "sales": 367411.0,
+        "profit": 88614.25,
+        "orders": 242,
+        "margin": 0.241186
+      },
+      "2018-03": {
+        "sales": 355704.0,
+        "profit": 82793.96,
+        "orders": 238,
+        "margin": 0.232761
+      },
+      "2018-06": {
+        "sales": 354902.0,
+        "profit": 87801.18,
+        "orders": 245,
+        "margin": 0.247396
+      },
+      "2018-07": {
+        "sales": 337092.0,
+        "profit": 86654.95,
+        "orders": 226,
+        "margin": 0.257066
+      },
+      "2017-05": {
+        "sales": 332524.0,
+        "profit": 80991.2,
+        "orders": 225,
+        "margin": 0.243565
+      },
+      "2018-08": {
+        "sales": 331014.0,
+        "profit": 79288.34,
+        "orders": 218,
+        "margin": 0.239532
+      },
+      "2017-07": {
+        "sales": 315531.0,
+        "profit": 77383.36,
+        "orders": 201,
+        "margin": 0.245248
+      },
+      "2018-04": {
+        "sales": 310150.0,
+        "profit": 76978.34,
+        "orders": 203,
+        "margin": 0.248197
+      },
+      "2017-10": {
+        "sales": 308026.0,
+        "profit": 69375.37,
+        "orders": 196,
+        "margin": 0.225226
+      },
+      "2017-06": {
+        "sales": 291454.0,
+        "profit": 69709.74,
+        "orders": 199,
+        "margin": 0.239179
+      },
+      "2017-08": {
+        "sales": 256089.0,
+        "profit": 66637.41,
+        "orders": 176,
+        "margin": 0.260212
+      },
+      "2016-10": {
+        "sales": 249639.0,
+        "profit": 61509.91,
+        "orders": 166,
+        "margin": 0.246395
+      },
+      "2017-04": {
+        "sales": 247773.0,
+        "profit": 59817.03,
+        "orders": 170,
+        "margin": 0.241419
+      },
+      "2015-03": {
+        "sales": 247156.0,
+        "profit": 66572.78,
+        "orders": 157,
+        "margin": 0.269355
+      },
+      "2015-10": {
+        "sales": 241726.0,
+        "profit": 63465.04,
+        "orders": 159,
+        "margin": 0.262549
+      },
+      "2017-03": {
+        "sales": 238956.0,
+        "profit": 59920.01,
+        "orders": 163,
+        "margin": 0.250758
+      },
+      "2016-04": {
+        "sales": 237272.0,
+        "profit": 59001.65,
+        "orders": 160,
+        "margin": 0.248667
+      },
+      "2018-01": {
+        "sales": 234739.0,
+        "profit": 60427.9,
+        "orders": 155,
+        "margin": 0.257426
+      },
+      "2015-08": {
+        "sales": 230161.0,
+        "profit": 54424.99,
+        "orders": 153,
+        "margin": 0.236465
+      },
+      "2016-08": {
+        "sales": 229543.0,
+        "profit": 58561.35,
+        "orders": 159,
+        "margin": 0.255121
+      },
+      "2016-05": {
+        "sales": 222722.0,
+        "profit": 56158.91,
+        "orders": 146,
+        "margin": 0.252148
+      },
+      "2015-07": {
+        "sales": 220986.0,
+        "profit": 53604.46,
+        "orders": 143,
+        "margin": 0.242569
+      },
+      "2016-07": {
+        "sales": 215776.0,
+        "profit": 56951.8,
+        "orders": 140,
+        "margin": 0.263939
+      },
+      "2016-03": {
+        "sales": 212164.0,
+        "profit": 58060.58,
+        "orders": 138,
+        "margin": 0.273659
+      },
+      "2015-06": {
+        "sales": 206064.0,
+        "profit": 51360.52,
+        "orders": 135,
+        "margin": 0.249245
+      },
+      "2016-06": {
+        "sales": 205388.0,
+        "profit": 54424.72,
+        "orders": 138,
+        "margin": 0.264985
+      },
+      "2015-04": {
+        "sales": 203258.0,
+        "profit": 51679.95,
+        "orders": 135,
+        "margin": 0.254258
+      },
+      "2018-02": {
+        "sales": 166267.0,
+        "profit": 41157.33,
+        "orders": 107,
+        "margin": 0.247538
+      },
+      "2015-05": {
+        "sales": 164263.0,
+        "profit": 37879.04,
+        "orders": 122,
+        "margin": 0.2306
+      },
+      "2017-02": {
+        "sales": 132982.0,
+        "profit": 32683.32,
+        "orders": 83,
+        "margin": 0.245773
+      },
+      "2017-01": {
+        "sales": 131727.0,
+        "profit": 29008.8,
+        "orders": 89,
+        "margin": 0.220219
+      },
+      "2015-01": {
+        "sales": 122497.0,
+        "profit": 32594.5,
+        "orders": 79,
+        "margin": 0.266084
+      },
+      "2016-02": {
+        "sales": 90823.0,
+        "profit": 24115.62,
+        "orders": 64,
+        "margin": 0.265523
+      },
+      "2016-01": {
+        "sales": 89009.0,
+        "profit": 20487.32,
+        "orders": 58,
+        "margin": 0.230171
+      },
+      "2015-02": {
+        "sales": 66030.0,
+        "profit": 18125.94,
+        "orders": 46,
+        "margin": 0.274511
+      }
+    },
+    "category": {
+      "Eggs, Meat & Fish": {
+        "sales": 2267401.0,
+        "profit": 567357.22,
+        "orders": 1490,
+        "margin": 0.250224
+      },
+      "Snacks": {
+        "sales": 2237546.0,
+        "profit": 568178.85,
+        "orders": 1514,
+        "margin": 0.253929
+      },
+      "Food Grains": {
+        "sales": 2115272.0,
+        "profit": 529162.64,
+        "orders": 1398,
+        "margin": 0.250163
+      },
+      "Bakery": {
+        "sales": 2112281.0,
+        "profit": 528521.06,
+        "orders": 1413,
+        "margin": 0.250213
+      },
+      "Fruits & Veggies": {
+        "sales": 2100727.0,
+        "profit": 530400.38,
+        "orders": 1418,
+        "margin": 0.252484
+      },
+      "Beverages": {
+        "sales": 2085313.0,
+        "profit": 525605.76,
+        "orders": 1400,
+        "margin": 0.252051
+      },
+      "Oil & Masala": {
+        "sales": 2038442.0,
+        "profit": 497895.29,
+        "orders": 1361,
+        "margin": 0.244253
+      }
+    },
+    "subcategory": {
+      "Health Drinks": {
+        "sales": 1051439.0,
+        "profit": 267469.79,
+        "orders": 719,
+        "margin": 0.254385
+      },
+      "Soft Drinks": {
+        "sales": 1033874.0,
+        "profit": 258135.97,
+        "orders": 681,
+        "margin": 0.249678
+      },
+      "Cookies": {
+        "sales": 768213.0,
+        "profit": 190643.7,
+        "orders": 520,
+        "margin": 0.248165
+      },
+      "Breads & Buns": {
+        "sales": 742586.0,
+        "profit": 190764.98,
+        "orders": 502,
+        "margin": 0.256893
+      },
+      "Noodles": {
+        "sales": 735435.0,
+        "profit": 193685.81,
+        "orders": 495,
+        "margin": 0.263362
+      },
+      "Chocolates": {
+        "sales": 733898.0,
+        "profit": 183849.34,
+        "orders": 499,
+        "margin": 0.250511
+      },
+      "Masalas": {
+        "sales": 697480.0,
+        "profit": 168999.11,
+        "orders": 463,
+        "margin": 0.2423
+      },
+      "Cakes": {
+        "sales": 685612.0,
+        "profit": 168398.46,
+        "orders": 452,
+        "margin": 0.245618
+      },
+      "Biscuits": {
+        "sales": 684083.0,
+        "profit": 169357.62,
+        "orders": 459,
+        "margin": 0.247569
+      },
+      "Spices": {
+        "sales": 672876.0,
+        "profit": 160302.6,
+        "orders": 447,
+        "margin": 0.238235
+      },
+      "Edible Oil & Ghee": {
+        "sales": 668086.0,
+        "profit": 168593.58,
+        "orders": 451,
+        "margin": 0.252353
+      },
+      "Mutton": {
+        "sales": 611200.0,
+        "profit": 151389.4,
+        "orders": 394,
+        "margin": 0.247692
+      },
+      "Eggs": {
+        "sales": 575156.0,
+        "profit": 144669.92,
+        "orders": 379,
+        "margin": 0.251532
+      },
+      "Fish": {
+        "sales": 560548.0,
+        "profit": 147248.01,
+        "orders": 369,
+        "margin": 0.262686
+      },
+      "Organic Staples": {
+        "sales": 558929.0,
+        "profit": 144136.89,
+        "orders": 372,
+        "margin": 0.257881
+      },
+      "Fresh Fruits": {
+        "sales": 551212.0,
+        "profit": 134668.35,
+        "orders": 369,
+        "margin": 0.244313
+      },
+      "Atta & Flour": {
+        "sales": 534649.0,
+        "profit": 127861.1,
+        "orders": 353,
+        "margin": 0.23915
+      },
+      "Fresh Vegetables": {
+        "sales": 525842.0,
+        "profit": 131273.33,
+        "orders": 354,
+        "margin": 0.249644
+      },
+      "Dals & Pulses": {
+        "sales": 523371.0,
+        "profit": 130232.29,
+        "orders": 343,
+        "margin": 0.248834
+      },
+      "Chicken": {
+        "sales": 520497.0,
+        "profit": 124049.89,
+        "orders": 348,
+        "margin": 0.23833
+      },
+      "Organic Vegetables": {
+        "sales": 520271.0,
+        "profit": 133596.37,
+        "orders": 347,
+        "margin": 0.256782
+      },
+      "Organic Fruits": {
+        "sales": 503402.0,
+        "profit": 130862.33,
+        "orders": 348,
+        "margin": 0.259956
+      },
+      "Rice": {
+        "sales": 498323.0,
+        "profit": 126932.36,
+        "orders": 330,
+        "margin": 0.254719
+      }
+    },
+    "region": {
+      "West": {
+        "sales": 4798743.0,
+        "profit": 1192004.61,
+        "orders": 3203,
+        "margin": 0.248399
+      },
+      "East": {
+        "sales": 4248368.0,
+        "profit": 1074345.58,
+        "orders": 2848,
+        "margin": 0.252884
+      },
+      "Central": {
+        "sales": 3468156.0,
+        "profit": 856806.84,
+        "orders": 2323,
+        "margin": 0.24705
+      },
+      "South": {
+        "sales": 2440461.0,
+        "profit": 623562.89,
+        "orders": 1619,
+        "margin": 0.25551
+      },
+      "North": {
+        "sales": 1254.0,
+        "profit": 401.28,
+        "orders": 1,
+        "margin": 0.32
+      }
+    },
+    "city": {
+      "Kanyakumari": {
+        "sales": 706764.0,
+        "profit": 172217.74,
+        "orders": 459,
+        "margin": 0.243671
+      },
+      "Vellore": {
+        "sales": 676550.0,
+        "profit": 174073.01,
+        "orders": 435,
+        "margin": 0.257295
+      },
+      "Bodi": {
+        "sales": 667177.0,
+        "profit": 173655.13,
+        "orders": 442,
+        "margin": 0.260283
+      },
+      "Tirunelveli": {
+        "sales": 659812.0,
+        "profit": 165169.01,
+        "orders": 446,
+        "margin": 0.250327
+      },
+      "Perambalur": {
+        "sales": 659738.0,
+        "profit": 171132.19,
+        "orders": 434,
+        "margin": 0.259394
+      },
+      "Salem": {
+        "sales": 657093.0,
+        "profit": 160899.3,
+        "orders": 431,
+        "margin": 0.244865
+      },
+      "Pudukottai": {
+        "sales": 653179.0,
+        "profit": 164072.63,
+        "orders": 430,
+        "margin": 0.251191
+      },
+      "Tenkasi": {
+        "sales": 643652.0,
+        "profit": 156230.72,
+        "orders": 432,
+        "margin": 0.242725
+      },
+      "Karur": {
+        "sales": 642273.0,
+        "profit": 169305.94,
+        "orders": 430,
+        "margin": 0.263604
+      },
+      "Krishnagiri": {
+        "sales": 637273.0,
+        "profit": 160477.48,
+        "orders": 440,
+        "margin": 0.251819
+      },
+      "Chennai": {
+        "sales": 634963.0,
+        "profit": 160921.33,
+        "orders": 432,
+        "margin": 0.253434
+      },
+      "Coimbatore": {
+        "sales": 634748.0,
+        "profit": 157399.41,
+        "orders": 428,
+        "margin": 0.247971
+      },
+      "Ramanadhapuram": {
+        "sales": 634386.0,
+        "profit": 158951.03,
+        "orders": 421,
+        "margin": 0.250559
+      },
+      "Cumbum": {
+        "sales": 626047.0,
+        "profit": 156355.13,
+        "orders": 417,
+        "margin": 0.24975
+      },
+      "Madurai": {
+        "sales": 617836.0,
+        "profit": 152548.61,
+        "orders": 408,
+        "margin": 0.246908
+      },
+      "Virudhunagar": {
+        "sales": 606820.0,
+        "profit": 150816.69,
+        "orders": 416,
+        "margin": 0.248536
+      },
+      "Ooty": {
+        "sales": 599292.0,
+        "profit": 150078.92,
+        "orders": 404,
+        "margin": 0.250427
+      },
+      "Namakkal": {
+        "sales": 598530.0,
+        "profit": 145502.1,
+        "orders": 403,
+        "margin": 0.243099
+      },
+      "Viluppuram": {
+        "sales": 581274.0,
+        "profit": 144200.64,
+        "orders": 397,
+        "margin": 0.248077
+      },
+      "Theni": {
+        "sales": 579553.0,
+        "profit": 142739.78,
+        "orders": 387,
+        "margin": 0.246293
+      },
+      "Dindigul": {
+        "sales": 575631.0,
+        "profit": 144872.95,
+        "orders": 396,
+        "margin": 0.251677
+      },
+      "Dharmapuri": {
+        "sales": 571553.0,
+        "profit": 141593.05,
+        "orders": 376,
+        "margin": 0.247734
+      },
+      "Nagercoil": {
+        "sales": 551435.0,
+        "profit": 137848.47,
+        "orders": 373,
+        "margin": 0.249981
+      },
+      "Trichy": {
+        "sales": 541403.0,
+        "profit": 136059.94,
+        "orders": 357,
+        "margin": 0.25131
+      }
+    },
+    "state": {
+      "Tamil Nadu": {
+        "sales": 14956982.0,
+        "profit": 3747121.2,
+        "orders": 9994,
+        "margin": 0.250527
+      }
+    }
+  }
+}
