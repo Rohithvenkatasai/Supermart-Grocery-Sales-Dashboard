@@ -8,7 +8,7 @@ An interactive, offline-ready business intelligence dashboard for management to 
 
 1. Download this repository as a ZIP (**Code → Download ZIP**) and extract it, or clone it.
 2. Open `index.html` in Chrome, Edge, Firefox or Safari. No Python installation, server, internet connection or API key is required.
-3. Filter by year, month, category, subcategory, region or city. All metrics, charts and insights update together. Use **Reset** to return to all orders, or **Export filtered data** to download your selection.
+3. Filter by year, month, category, subcategory, region or city. All metrics, charts and insights update together. Filters narrow left to right: incompatible later selections reset automatically, and only matching options are available. Use **Reset** to return to all orders, or **Export filtered data** to download your selection. Select a year for a prior-year KPI comparison using the same remaining filters. Use the Performance Explorer to search and rank groups by sales, profit, margin or orders. Use Print / PDF to save a formatted report, and expand View monthly figures for exact monthly results.
 
 ## Results (all data)
 
@@ -56,6 +56,10 @@ python3 scripts/prepare_data.py /path/to/original.csv
 ```
 
 Python 3.10+ standard library only. The script validates required fields and unique identifiers, creates the cleaned anonymous CSV and packed JavaScript data, and writes summary totals and grouped measures in `data/validation.json`. It refuses invalid source rows rather than silently dropping them.
+
+## Verification
+
+Run `node scripts/test_dashboard.cjs` to check totals, cascading filter behavior, year comparison, drilldown ranking, CSV export and reset. The test uses a lightweight DOM stub and does not replace browser visual review.
 
 ## Repository structure
 
